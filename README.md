@@ -21,6 +21,24 @@ This platform enables surplus food distribution efficiently using role-based das
 
 ---
 
+## 🧠 Architecture
+
+Frontend (React) → REST API → Backend (Node/Express) → Database
+
+## 👥 User Roles
+
+- Restaurant → Add food
+- NGO → Request food
+- Volunteer → Deliver
+- Admin → Monitor system
+
+## 🔄 Workflow
+
+1. Restaurant adds surplus food
+2. NGO requests food
+3. Volunteer gets assigned
+4. Delivery completed
+
 ## 🛠️ Tech Stack
 
 ### Frontend
